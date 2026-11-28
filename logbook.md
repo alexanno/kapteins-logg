@@ -2,6 +2,18 @@
 
 ---
 
+## 28. november 2026, 19:15 | 58.6224°N, 9.1174°Ø
+_**Vær**: skyet — **Temp**: 4.0 °C — **Vind**: 7.7 m/s fra SSO — **Trykk**: 1032.6 hPa — **Skydekke**: 100.0 %_
+
+28. November. Aftenstide. Vi befinner os nu ved posisjon 58.6224°N, 9.1174°Ø. En besynderlig vending i været har indtruffet; frosten, som i dagevis har bidt i mannskapets lemmer, har sluppet sit grep, og temperaturen er steget til 4.0 grader. Men denne mildhed bringer ingen ro, thi vinden har drejet brått mod SSO og puster nu med 7.7 meter per sekund, med voldsomme kast opp til 13.1 som får Frierholmen til at kreve hver en manns årvåkenhed. Barometeret holder sig fast ved 1032.6 hPa, mens himmelen forbliver lukket med et skydekke på 100 prosent, hvilket holder os i et evigt grått skumringslys. Styrmanden melder at nedbøren har uteblivet indtil nu, omend sjanse for regn stiger til 35.6 prosent i løbet af de næste tolv timer. Mannskapet puster lettet over varmen, men frygter den ustadige vind.
+
+*Vinden vender, isen tiner,*
+*mens himmelen grå og tung forblir i sine liner.*
+
+Kaptein Salveson
+
+---
+
 ## 27. november 2026, 20:26 | 58.6307°N, 9.0335°Ø
 _**Vær**: skyet — **Temp**: -1.6 °C — **Vind**: 2.5 m/s fra N — **Trykk**: 1035.2 hPa — **Skydekke**: 100.0 %_
 
