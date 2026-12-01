@@ -2,6 +2,18 @@
 
 ---
 
+## 1. desember 2026, 00:35 | 58.6172°N, 9.0567°Ø
+_**Vær**: regn — **Temp**: 8.2 °C — **Vind**: 9.9 m/s fra SSV — **Trykk**: 1015.4 hPa — **Skydekke**: 100.0 %_
+
+1. December. Midnattsstide. Vi befinner os nu ved posisjon 58.6172°N, 9.0567°Ø. En besynderlig mildhed har indfundet sig, thi temperaturen er steget til hele 8.2 grader, hvilket er en velsignelse efter novembers bitre frost. Men denne varme bringer med sig en urolig sjæl; barometeret er faldet ynderligt til 1015.4 hPa, og vinden fra SSV puster nu med en styrke paa 9.9 meter per sekund, med voldsomme kast opp til 18.4 som får Frierholmen til at krænge dybt i søen. Himlen er fuldstændig lukket, og styrmanden melder at regnet nu vil ramme os med hundrede procents visshed, hvilket vil holde os i en konstant strøm af vand de næste tolv timer. Mannskapet klager over den gennemvåde tilstand, men takker Gud for at isen er endelig fordrevet fra riggen.
+
+*Sydvestenvinden river og sliter i seil,*
+*mens regnet vasker bort vinterens feil.*
+
+Kaptein Salveson
+
+---
+
 ## 29. november 2026, 19:40 | 58.6312°N, 9.1427°Ø
 _**Vær**: lett regn — **Temp**: 4.0 °C — **Vind**: 6.5 m/s fra S — **Trykk**: 1020.6 hPa — **Skydekke**: 100.0 %_
 
