@@ -2,6 +2,18 @@
 
 ---
 
+## 2. desember 2026, 09:41 | 58.6095°N, 9.0383°Ø
+_**Vær**: tåke — **Temp**: 10.3 °C — **Vind**: 2.5 m/s fra SV — **Trykk**: 1010.7 hPa — **Skydekke**: 99.2 %_
+
+2. December. Formiddagstide. Vi befinner os nu ved posisjon 58.6095°N, 9.0383°Ø. En besynderlig varme fortsætter at herske, og temperaturen er steget til hele 10.3 grader, hvilket er højst usædvanligt for denne tid af Aaret. Men denne mildhed er købt med en tæt og kvælende tåge; skydekket er paa 99.2 prosent og sigten næsten nul, thi tågeandelen er meldt til 98.1 prosent. Barometeret er faldet ynderligt til 1010.7 hPa, og vinden fra SV puster nu kun med 2.5 meter per sekund, omend kastene når 6.3. Frierholmen glider lydløst frem gennem det hvide slør, og mannskabet står nu på vakt med ørerne spidset efter andre skibes signalhorn. Styrmanden melder at tågen vil holde os fangne i denne hvide verden den kommende time, skjønt himmelen kan klare op i løbet af tolv timer.
+
+*Verden forsvundet i hvidt og graa,*
+*kun lyden af bølger kan man nu forstaa.*
+
+Kaptein Salveson
+
+---
+
 ## 1. desember 2026, 00:35 | 58.6172°N, 9.0567°Ø
 _**Vær**: regn — **Temp**: 8.2 °C — **Vind**: 9.9 m/s fra SSV — **Trykk**: 1015.4 hPa — **Skydekke**: 100.0 %_
 
