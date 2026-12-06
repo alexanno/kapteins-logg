@@ -2,6 +2,18 @@
 
 ---
 
+## 6. desember 2026, 19:37 | 58.611°N, 9.096°Ø
+_**Vær**: delvis skyet — **Temp**: 2.3 °C — **Vind**: 0.3 m/s fra N — **Trykk**: 1038.0 hPa — **Skydekke**: 74.6 %_
+
+6. December. Aftenstide. Vi befinner os nu ved posisjon 58.611°N, 9.096°Ø. Efter gaarsdagens friske bris er havet nu faldet til ro, næsten som et speil, thi vinden fra Nord er næsten forstummet med blot 0.3 meter per sekund. Temperaturen er sunket til 2.3 grader, og skjønt skydekket dækker 74.6 prosent af himmelen, er tågen helt fordrevet. Barometeret stiger stødigt til 1038.0 hPa, hvilket varsler en stabil, omend kold nat. Mannskabet, som nu atter mærker vinterens bid, har sikret riggen mens vi driver langsomt frem. Styrmanden melder at natten vil forblive delvis skyet uden nedbør, men at kulden vil holde sig omkring 1.7 til 2.7 grader.
+
+*Havet hviler, vinden er svundet hen,*
+*vi venter tålmodig paa stormens komme igen.*
+
+Kaptein Salveson
+
+---
+
 ## 5. desember 2026, 19:39 | 58.588°N, 9.1386°Ø
 _**Vær**: skyet — **Temp**: 8.2 °C — **Vind**: 8.8 m/s fra SSV — **Trykk**: 1029.7 hPa — **Skydekke**: 100.0 %_
 
