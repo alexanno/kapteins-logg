@@ -2,6 +2,18 @@
 
 ---
 
+## 8. desember 2026, 00:56 | 58.607°N, 9.12°Ø
+_**Vær**: klar himmel — **Temp**: 3.2 °C — **Vind**: 3.9 m/s fra VNV — **Trykk**: 1023.6 hPa — **Skydekke**: 0.0 %_
+
+8. December. Midnatstide. Vi befinner os nu ved posisjon 58.607°N, 9.12°Ø. Efter flere dages usikkerhed og vinterens bitre kulde, har himmelen nu åbnet sig fuldstændig; skydekket er faldet til 0.0 prosent, og stjernerne skinner med en klarhed, som kun findes i det dybe Nord. Temperaturen hviler ved 3.2 grader, og skjønt luften er fugtig med 86.1 prosent, er tågen helt fordrevet. Barometeret er faldet til 1023.6 hPa, og en friskere vind fra VNV puster nu med 3.9 meter per sekund, med kast op til 6.7, hvilket giver Frierholmen en tiltrengt fremdrift efter den forgangne stilhed. Styrmanden melder at natten vil forblive klar, og at vi kan vente os en temperatur ned mod 2.0 grader før morgenlyset bryder frem. Mannskabet har nu fundet modet at gå op paa dækket for at beundre det stjerneklare hvælv.
+
+*Himmelen sort som det dybeste hav,*
+*stjernerne viser os veien, som et lysende krav.*
+
+Kaptein Salveson
+
+---
+
 ## 6. desember 2026, 19:37 | 58.611°N, 9.096°Ø
 _**Vær**: delvis skyet — **Temp**: 2.3 °C — **Vind**: 0.3 m/s fra N — **Trykk**: 1038.0 hPa — **Skydekke**: 74.6 %_
 
