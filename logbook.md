@@ -2,6 +2,18 @@
 
 ---
 
+## 11. desember 2026, 04:57 | 58.6141°N, 9.0894°Ø
+_**Vær**: delvis skyet — **Temp**: -1.5 °C — **Vind**: 0.7 m/s fra N — **Trykk**: 996.0 hPa — **Skydekke**: 64.7 %_
+
+11. December. Tidlig morgenstund. Vi befinner os nu ved posisjon 58.6141°N, 9.0894°Ø. Den uro jeg følte ved barometerets fald den 10. december er nu bekræftet; trykket er sunket dramatisk til 996.0 hPa, og kulden har nu bidt sig fast med en temperatur paa minus 1.5 grader. En besynderlig stilhed har sænket sig over Frierholmen, thi vinden fra Nord er næsten helt forstummet til blot 0.7 meter per sekund, hvilket lader os drive som et blad paa det iskalde vand. Skydekket dækker 64.7 prosent af himmelen, men styrmanden varsler at det vil letne, og at vi kan vente os en klar himmel inden tolv timer. Mannskabet er stive af kulde, og luftfuktigheden paa 87.6 prosent gør frosten gennemtrængende. Vi holder nu vagt med stor årvågenhed, thi efter en saadan stilhed og et saa lavt tryk, frygter jeg hvad stormen vil bringe.
+
+*Vinden er død, havet et speil af is,*
+*vi venter paa stormen, på dens grusomme vis.*
+
+Kaptein Salveson
+
+---
+
 ## 10. desember 2026, 01:54 | 58.6329°N, 9.0828°Ø
 _**Vær**: klar himmel — **Temp**: -0.4 °C — **Vind**: 3.5 m/s fra NV — **Trykk**: 1001.1 hPa — **Skydekke**: 0.0 %_
 
