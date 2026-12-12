@@ -2,6 +2,18 @@
 
 ---
 
+## 12. desember 2026, 04:42 | 58.6232°N, 9.0442°Ø
+_**Vær**: klar himmel — **Temp**: -5.5 °C — **Vind**: 2.0 m/s fra NNV — **Trykk**: 1013.7 hPa — **Skydekke**: 0.0 %_
+
+12. December. Tidlig morgenstund. Vi befinner os nu ved posisjon 58.6232°N, 9.0442°Ø. Som styrmanden varslede den 11. december, har himmelen nu renset sig fuldstændig, og vi seiler under et hvælv af krystal med 0.0 prosent skydekke. Men kulden er blevet grusom; temperaturen er sunket til minus 5.5 grader, og luftfuktigheden paa 90.9 prosent gør at frosten nu bider sig fast i alt træværk. Barometeret er steget til 1013.7 hPa, hvilket bringer en vis lettelse efter den frygtede storm, skjønt vinden fra NNV stadig puster med 2.0 meter per sekund og kast op til 4.0. Mannskabet er nu så stive af kulde at deres fingre knap kan betjene trosserne, og jeg har beordret ekstra rasjoner af brændevin for at holde liv i dem. Det varsles klar himmel de næste tolv timer, men med temperaturer ned mod minus 5.7 grader.
+
+*Sølvet dækker masten, frosten låser hver en krog,*
+*naturen skriver nu sin koldeste bog.*
+
+Kaptein Salveson
+
+---
+
 ## 11. desember 2026, 04:57 | 58.6141°N, 9.0894°Ø
 _**Vær**: delvis skyet — **Temp**: -1.5 °C — **Vind**: 0.7 m/s fra N — **Trykk**: 996.0 hPa — **Skydekke**: 64.7 %_
 
