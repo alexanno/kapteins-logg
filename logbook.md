@@ -2,6 +2,18 @@
 
 ---
 
+## 15. desember 2026, 09:04 | 58.6268°N, 9.0893°Ø
+_**Vær**: tåke — **Temp**: 1.7 °C — **Vind**: 1.1 m/s fra VNV — **Trykk**: 1010.6 hPa — **Skydekke**: 100.0 %_
+
+15. December. Formiddagstide. Vi befinner os nu ved posisjon 58.6268°N, 9.0893°Ø. Som varslet den 14. december, er himmelen nu totalt lukket med et skydekke paa 100.0 prosent, og en tyk, kvelende tåge dækker nu 63.2 prosent af horisonten, hvilket gjør sigten næsten ikke-eksisterende. Temperaturen er dog steget til 1.7 grader, men med en luftfuktighed paa 100.0 prosent føles luften tung og rå som et vådt klede over ansigtet. Vinden er vendt mod VNV og puster blot med 1.1 meter per sekund, hvilket lader Frierholmen drive langsomt i det grå mørke. Barometeret viser 1010.6 hPa, og styrmanden melder at tågen vil letne og blive lettskyet inden seks timer. Mannskabet er lettet over at frosten har sluppet sit greb, skjønt vi nu seiler i en hvid glemsel.
+
+*Hvor land og hav i tågen smelter,*
+*stille driver vi, mens mørket velter.*
+
+Kaptein Salveson
+
+---
+
 ## 14. desember 2026, 02:51 | 58.596°N, 9.0843°Ø
 _**Vær**: skyet — **Temp**: -3.2 °C — **Vind**: 1.0 m/s fra N — **Trykk**: 1015.7 hPa — **Skydekke**: 99.9 %_
 
