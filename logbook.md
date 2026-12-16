@@ -2,6 +2,18 @@
 
 ---
 
+## 16. desember 2026, 20:32 | 58.625°N, 9.1012°Ø
+_**Vær**: skyet — **Temp**: 4.1 °C — **Vind**: 2.1 m/s fra NV — **Trykk**: 1002.5 hPa — **Skydekke**: 100.0 %_
+
+16. December. Aftenstide. Vi befinner os nu ved posisjon 58.625°N, 9.1012°Ø. Som varslet i morgenstunden, har regnet endnu ikke fundet os, skjønt himmelen forbliver tung og lukket med et skydekke paa 100.0 prosent. Tågen er nu helt vigen, men luftfuktigheden paa 94.5 prosent gør at kulden stadig klamrer sig til dækket. Temperaturen er sunket noe til 4.1 grader, og barometeret viser nu et fald til 1002.5 hPa. Vinden er vendt mod NV og puster med 2.1 meter per sekund, dog med kast op til 5.4, hvilket holder Frierholmen i en stødig, omend langsom, gang. Styrmanden melder at vi skal vente os skyet vær de næste seks timer, med temperaturer som vil falde mod 1.2 grader. Mannskabet har nu tørret deres klæder, men frygter at kulden atter vil bide inden morgenrøden.
+
+*Himmelen er mørk, som et dybt, sort hav,*
+*vi seiler i stilhed, mens natten tager sit krav.*
+
+Kaptein Salveson
+
+---
+
 ## 16. desember 2026, 05:21 | 58.6251°N, 9.1352°Ø
 _**Vær**: tåke — **Temp**: 4.4 °C — **Vind**: 2.8 m/s fra NNV — **Trykk**: 1004.3 hPa — **Skydekke**: 100.0 %_
 
