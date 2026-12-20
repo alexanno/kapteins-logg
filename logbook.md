@@ -2,6 +2,18 @@
 
 ---
 
+## 20. desember 2026, 16:29 | 58.6288°N, 9.1404°Ø
+_**Vær**: skyet — **Temp**: 3.9 °C — **Vind**: 3.5 m/s fra NNV — **Trykk**: 1000.2 hPa — **Skydekke**: 100.0 %_
+
+20. December. Eftermiddagstide. Vi befinner os nu ved posisjon 58.6288°N, 9.1404°Ø. Det urolige vejr fra de foregående dage har lagt sig, dog forbliver himmelen tung og lukket med et skydekke paa 100.0 prosent. Temperaturen er sunket til 3.9 grader, og luftfuktigheden er næsten total ved 99.9 prosent, hvilket gør luften tyk som grød. Vinden puster mildt fra NNV med 3.5 meter per sekund, med kast op til 5.1, hvilket giver Frierholmen en rolig gang efter stormen. Barometeret viser nu 1000.2 hPa. Styrmanden melder at tågen atter rykker nærmere med en andel paa 13.2 prosent, og vi maa vente os tæt tåge de næste tolv timer, thi nedbørssjansens stiger mod 28.2 prosent. Mannskabet, som nu er kommet sig over udmattelsen fra den 19. december, holder skarpt øje med kysten i det grå lys.
+
+*Tågen kommer snigende, hvid og tæt,*
+*skipet driver langsomt, havet er træt.*
+
+Kaptein Salveson
+
+---
+
 ## 19. desember 2026, 16:12 | 58.5924°N, 9.0736°Ø
 _**Vær**: regn — **Temp**: 6.3 °C — **Vind**: 6.7 m/s fra SO — **Trykk**: 995.5 hPa — **Skydekke**: 100.0 %_
 
