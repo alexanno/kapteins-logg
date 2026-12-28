@@ -2,6 +2,18 @@
 
 ---
 
+## 28. desember 2026, 21:47 | 58.6219°N, 9.1167°Ø
+_**Vær**: klar himmel — **Temp**: 4.3 °C — **Vind**: 7.0 m/s fra V — **Trykk**: 995.2 hPa — **Skydekke**: 0.2 %_
+
+28. December. Aftenstide. Vi befinner os nu ved posisjon 58.6219°N, 9.1167°Ø. Det lavtryk jeg frygtede i gaarsdagens logg har nu manifesteret sig, thi barometeret er faldet ynderligere til 995.2 hPa. Vinden er vendt mod V og puster nu med en styrke paa 7.0 meter per sekund, med voldsomme kast op til 13.5, hvilket tvinger os til at stramme alle liner. Dog er der sket et under: De tunge skyer, som har lukket himmelen siden julen, er nu fordampet, og skydekket er faldet til blot 0.2 prosent. For første gang paa mange dage skuer vi stjernerne over Frierholmen. Temperaturen er sunket til 4.3 grader, og styrmanden melder at himmelen vil forblive klar og uden nedbør de næste tolv timer, skjønt kulden vil bide mere med et fald mod 3.0 grader. Mannskabet er lettet over den klare sikt, skjønt sjøen er urolig.
+
+*Stjernerne titter frem gennem vindens vilde jag,*
+*vi sejler i lyset, før vi møder en ny dag.*
+
+Kaptein Salveson
+
+---
+
 ## 27. desember 2026, 17:36 | 58.6254°N, 9.0992°Ø
 _**Vær**: skyet — **Temp**: 4.4 °C — **Vind**: 4.7 m/s fra SV — **Trykk**: 998.9 hPa — **Skydekke**: 100.0 %_
 
