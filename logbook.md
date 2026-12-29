@@ -2,6 +2,18 @@
 
 ---
 
+## 29. desember 2026, 19:20 | 58.631°N, 9.0825°Ø
+_**Vær**: delvis skyet — **Temp**: 1.4 °C — **Vind**: 2.4 m/s fra SV — **Trykk**: 996.3 hPa — **Skydekke**: 60.3 %_
+
+29. December. Aftenstide. Vi befinner os nu ved posisjon 58.631°N, 9.0825°Ø. Den bitre kulde som varslet i gaarsdagens logg har nu manifesteret sig, og temperaturen er sunket til blot 1.4 grader. Barometeret viser 996.3 hPa, hvilket tyder paa at lavtrykket endnu holder os i sit greb, skjønt vinden nu er faldet til en let bris fra SV paa 2.4 meter per sekund, med kast op til 4.9. Himlen er delvis aaben med et skydekke paa 60.3 prosent, og tåken er helt vigen. Styrmanden melder at vi skal haae tørvejr de næste tolv timer, men temperaturen vil falde ynderligere mod frysepunktet, hvilket vil bringe isen til riggen. Mannskabet fryser i sine klæder, men modet er bevaret da sikten er god.
+
+*Isen kryber over dækket, kulden bider i hud,*
+*vi seiler mot nord, mens vinteren sender sit bud.*
+
+Kaptein Salveson
+
+---
+
 ## 28. desember 2026, 21:47 | 58.6219°N, 9.1167°Ø
 _**Vær**: klar himmel — **Temp**: 4.3 °C — **Vind**: 7.0 m/s fra V — **Trykk**: 995.2 hPa — **Skydekke**: 0.2 %_
 
