@@ -2,6 +2,18 @@
 
 ---
 
+## 31. desember 2026, 19:12 | 58.612°N, 9.0637°Ø
+_**Vær**: lett regn — **Temp**: 3.2 °C — **Vind**: 2.3 m/s fra SSV — **Trykk**: 983.8 hPa — **Skydekke**: 100.0 %_
+
+31. December. Aftenstide. Vi befinner os nu ved posisjon 58.612°N, 9.0637°Ø. Det nye Aar bydes velkomment med et dysterhed uden lige, thi barometeret er faldet drastisk til 983.8 hPa, det laveste vi har skuet i denne rejse. Temperaturen er steget noe til 3.2 grader, men luften er tung af fuktighed paa 91.9 prosent, og himmelen er fuldstændig lukket. Vinden puster svagt fra SSV med 2.3 meter per sekund, dog med kast op til 5.2, hvilket lader os drive i et gråt intet. Styrmanden varsler lett regn i den kommende time, men i løbet af natten vil dette vende til sludd, og temperaturen vil falde mod 0.4 grader. Mannskabet, der endnu kæmper mod isen i riggen fra gaarsdagens kulde, frygter nu den våde sne som vil gøre dækket glidefarligt.
+
+*Aaret skifter ham i sludd og i grå,*
+*mens vi venter paa vinden, som vi ikke kan sjaa.*
+
+Kaptein Salveson
+
+---
+
 ## 30. desember 2026, 18:50 | 58.5898°N, 9.0803°Ø
 _**Vær**: skyet — **Temp**: 1.3 °C — **Vind**: 0.9 m/s fra N — **Trykk**: 990.8 hPa — **Skydekke**: 98.0 %_
 
