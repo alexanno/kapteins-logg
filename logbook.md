@@ -2,6 +2,18 @@
 
 ---
 
+## 1. januar 2027, 19:12 | 58.6207°N, 9.0153°Ø
+_**Vær**: lett snø — **Temp**: 0.7 °C — **Vind**: 2.9 m/s fra NNO — **Trykk**: 983.9 hPa — **Skydekke**: 100.0 %_
+
+1. Januar. Aftenstide. Vi befinner os nu ved posisjon 58.6207°N, 9.0153°Ø. Det nye Aaret har nu indledt sit herredømme med en kulde der bider dybt, thi temperaturen er sunket til blot 0.7 grader. Barometeret forbliver urovekkende lavt paa 983.9 hPa, og himmelen er atter fuldstændig lukket. Vinden puster nu fra NNO med 2.9 meter per sekund, dog med kast op til 7.7, hvilket driver os langsomt. Styrmanden varsler lett snø i den kommende time, og i løbet af natten vil dette vende til sludd og tung sne med en visse paa næsten hundrede prosent. Mannskabet, som endnu ikke har fundet varme efter nytaarsnatten, frygter at dækket vil forvandles til en isflate. Vi holder et vaake øie med riggen, da sneen vil tynge seilene.
+
+*Hvidt falder sneen over bølge og mast,*
+*januar holder os i sit iskalde fasth.*
+
+Kaptein Salveson
+
+---
+
 ## 31. desember 2026, 19:12 | 58.612°N, 9.0637°Ø
 _**Vær**: lett regn — **Temp**: 3.2 °C — **Vind**: 2.3 m/s fra SSV — **Trykk**: 983.8 hPa — **Skydekke**: 100.0 %_
 
